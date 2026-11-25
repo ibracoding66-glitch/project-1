@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificates — Ibrahim Al Abrar</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0d0d11;
+      --card-bg: #16161d;
+      --text-main: #f4f4f6;
+      --text-muted: #9ca3af;
+      --accent: #DC143C;
+      --accent-hover: #b01030;
+      --border-color: rgba(220, 20, 60, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .red {
+      color: var(--accent);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--accent);
+    }
+
+    .cert-section {
+      padding: 64px 0;
+    }
+
+    .cert-header {
+      max-width: 650px;
+      margin-bottom: 40px;
+    }
+
+    .cert-header h1 {
+      font-size: clamp(2.8rem, 5vw, 4.2rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .cert-desc {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 28px;
+    }
+
+    .cert-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--card-bg);
+      border: 1px solid #2a2a35;
+      border-radius: 14px;
+      padding: 18px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .cert-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .cert-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: contain; 
+      border-radius: 10px;
+      margin-bottom: 16px;
+      background-color: #0d0d11;
+      padding: 6px;
+    }
+
+    .cert-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-align: center;
+      transition: color 0.2s ease;
+    }
+
+    .cert-card span {
+      display: block;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .cert-card:hover h3 {
+      color: var(--accent);
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.88);
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+      z-index: 999;
+      cursor: zoom-out;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal img {
+      max-width: 92%;
+      max-height: 88vh;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .cert-section {
+        padding: 40px 0;
+      }
+
+      .cert-header {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Ibrahim&nbsp;Al Abrar</h1>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="hof.html">Hall Of Fame</a>
+        <a href="sertifikat.html" class="active">Certificates</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="cert-section">
+        <div class="cert-header">
+          <h1><span class="red">Certi</span>ficates.</h1>
+          <p class="cert-desc">
+            Surat pengakuan resmi dan sertifikat dari organisasi atas pengungkapan kerentanan yang bertanggung jawab.
+        </div>
+
+        <div class="cert-grid">
+          <!-- Nggone: NASA -->
+          <div class="cert-card" onclick="openModal('sertifikat/nasa.jpg')">
+            <img src="sertifikat/nasa.jpg" alt="NASA Letter of Recognition" />
+            <h3>NASA — Letter of Recognition</h3>
+            <span>Klik untuk memperbesar</span>
+          </div>
+
+          <!-- Nggone: Pemprov Lampung -->
+          <div class="cert-card" onclick="openModal('sertifikat/lampung.jpg')">
+            <img src="sertifikat/lampung.jpg" alt="Sertifikat Pemprov Lampung" />
+            <h3>Pemprov Lampung</h3>
+            <span>Klik untuk memperbesar</span>
+          </div>
+          <!-- Nggone Solok -->
+          <div class="cert-card" onclick="openModal('sertifikat/solok.jpg')">
+            <img src="sertifikat/solok.jpg" alt="Sertifikat Pemkot solok" />
+            <h3>Pemkot Solok</h3>
+            <span>Klik untuk memperbesar</span>
+          </div>
+          <!-- Nggone Drexel -->
+          <div class="cert-card" onclick="openModal('sertifikat/drexel.jpg')">
+            <img src="sertifikat/drexel.jpg" alt="Sertifikat Drexel University" />
+            <h3>Drexel — Letter of Recognition</h3>
+            <span>Klik untuk memperbesar</span>
+          </div>
+          <!-- Nggone Surakarta -->
+          <div class="cert-card" onclick="openModal('sertifikat/surakarta.jpg')">
+            <img src="sertifikat/surakarta.jpg" alt="Sertifikat Pemkot surakarta" />
+            <h3>Pemkot Surakarta</h3>
+            <span>Klik untuk memperbesar</span>
+          </div>
+          <!-- Nggone Magelang -->
+          <div class="cert-card" onclick="openModal('sertifikat/magelang.jpg')">
+            <img src="sertifikat/magelang.jpg" alt="Sertifikat Pemkot magelang" />
+            <h3>Pemkot Magelang</h3>
+            <span>Klik untuk memperbesar</span>
+          </div>
+          <!-- Nggone bmkg -->
+          <div class="cert-card" onclick="openModal('sertifikat/bmkg.jpg')">
+            <img src="sertifikat/bmkg.jpg" alt="Sertifikat bmkg" />
+            <h3>BMKG</h3>
+            <span>Klik untuk memperbesar</span>
+          </div>
+          <!-- Nggone bmkg -->
+          <div class="cert-card" onclick="openModal('sertifikat/sumedang.jpg')">
+            <img src="sertifikat/sumedang.jpg" alt="Sertifikat sumedang" />
+            <h3>Sumedang Kab.</h3>
+            <span>Klik untuk memperbesar</span>
+          </div>
+          
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Pop-up Zoom Gambar -->
+  <div class="modal" id="certModal" onclick="this.classList.remove('open')">
+    <img id="modalImg" src="" alt="Preview Sertifikat" />
+  </div>
+
+  <script>
+    function openModal(imgSrc) {
+      document.getElementById('modalImg').src = imgSrc;
+      document.getElementById('certModal').classList.add('open');
+    }
+  </script>
+</body>
+</html>

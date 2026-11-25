@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Ibrahim Al Abrar</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0d0d11;
+      --card-bg: #16161d;
+      --text-main: #f4f4f6;
+      --text-muted: #9ca3af;
+      --accent: #DC143C;
+      --border-color: rgba(220, 20, 60, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .red {
+      color: var(--accent);
+    }
+
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--accent);
+    }
+
+    
+    .about-section {
+      padding: 64px 0;
+      max-width: 780px;
+    }
+
+    .about-section h1 {
+      font-size: clamp(2.5rem, 4vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 18px;
+    }
+
+    .about-text strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+   
+    .sub-block {
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .sub-block h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+   
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-tag {
+      background-color: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text-main);
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .skill-tag:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    
+    .social-list {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      background-color: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .social-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .handle {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 16px;
+      }
+      nav {
+        gap: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Ibrahim&nbsp;Al Abrar</h1>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="hof.html">Hall Of Fame</a>
+        <a href="sertifikat.html">Certificates</a>
+        <a href="about.html" class="active">About</a>
+      </nav>
+    </header>
+
+    <main class="about-section">
+      <h1>About <span class="red">Me.</span></h1>
+      
+      <div class="about-text">
+        <p>
+          Hai, saya <strong>Ibrahim Al Abrar</strong> — seorang programmer mandiri sekaligus peneliti keamanan siber asal Boyolali, Jawa Tengah.
+        </p>
+        <p>
+          Berawal dari belajar membuat game sederhana, saya terus mengeksplorasi dunia teknologi, mulai dari mempelajari bahasa pemrograman hingga mendalami bidang keamanan siber.
+        </p>
+      </div>
+
+      <div class="sub-block">
+        <h2>My Skills</h2>
+          <div class="skills-list">
+          <span class="skill-tag">Ethical Hacking</span>
+          <span class="skill-tag">Web Security</span>
+          <span class="skill-tag">Bug Hunting</span>
+          <span class="skill-tag">HTML &amp; CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Game Development</span>
+        </h2>
+      </div>
+
+      </div>
+
+      <div class="sub-block">
+        <h2>Find me online</h2>
+        <div class="social-list">
+          <a href="https://instagram.com/ibracoding" target="_blank" rel="noopener noreferrer" class="social-btn">
+            Instagram <span class="handle">@ibracoding</span>
+          </a>
+          <a href="https://tiktok.com/@ibracoding" target="_blank" rel="noopener noreferrer" class="social-btn">
+            Tiktok <span class="handle">@ibracoding</span>
+          </a>
+          <a href="https://www.threads.com/@ibracoding" target="_blank" rel="noopener noreferrer" class="social-btn">
+            threads <span class="handle">@ibracoding</span>
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

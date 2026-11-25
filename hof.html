@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hall of Fame — Ibrahim Al Abrar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0d0d11;
+      --card-bg: #16161d;
+      --text-main: #f4f4f6;
+      --text-muted: #9ca3af;
+      --accent: #DC143C;
+      --border-color: rgba(220, 20, 60, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .red {
+      color: var(--accent);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--accent);
+    }
+
+   
+    .hof-section {
+      padding: 64px 0;
+    }
+
+    .hof-header {
+      max-width: 650px;
+      margin-bottom: 40px;
+    }
+
+    .hof-header h1 {
+      font-size: clamp(2.8rem, 5vw, 4.2rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hof-desc {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    
+    .hof-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 28px; 
+    }
+
+    .hof-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--card-bg);
+      border: 1px solid #2a2a35;
+      border-radius: 14px;
+      padding: 18px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: all 0.25s ease;
+    }
+
+    .hof-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .hof-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover; 
+      border-radius: 10px;
+      margin-bottom: 16px;
+      background-color: #0d0d11;
+    }
+
+    .hof-card p {
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-align: center;
+      transition: color 0.2s ease;
+    }
+
+    .hof-card:hover p {
+      color: var(--accent);
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hof-section {
+        padding: 40px 0;
+      }
+
+      .hof-header {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Ibrahim&nbsp;Al Abrar</h1>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="hof.html" class="active">Hall Of Fame</a>
+        <a href="sertifikat.html">Certificates</a>
+        <a href="#about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hof-section">
+        <div class="hof-header">
+          <h1><span class="red">Hall</span> of Fame.</h1>
+          <p class="hof-desc">
+            Daftar apresiasi resmi atas pelaporan celah keamanan secara bertanggung jawab (Responsible Disclosure).
+          </p>
+        </div>
+
+        <div class="hof-grid">
+          <a href="https://bugcrowd.com/engagements/nasa-vdp/hall_of_fames" class="hof-card">
+            <img src="foto/nasa.webp" alt="NASA" />
+            <p>NASA</p>
+          </a>
+
+          <a href="https://drexel.edu/it/security/services-processes/bug-bounty/" class="hof-card">
+            <img src="foto/drexel.jpg" alt="Drexel University" />
+            <p>Drexel University</p>
+          </a>
+
+          <a href="https://csirt.sumedangkab.go.id/hall-of-fame" class="hof-card">
+            <img src="foto/sumedang.png" alt="Sumedang Kab." />
+            <p>Sumedang Kab.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
